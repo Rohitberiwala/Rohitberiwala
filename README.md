@@ -23,3 +23,6 @@ Kali Linux BurpSuite Metasploit Nmap Wireshark
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohitberiwala&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohitberiwala&layout=compact&theme=tokyonight)
+
+### 🐍 My Contribution Snake
+![Snake Animation](https://raw.githubusercontent.com/Rohitberiwala/Rohitberiwala/output/github-contribution-grid-snake.svg)
