@@ -1,28 +1,13 @@
-# Hi, I'm Rohit (Viking) 👋
-### 🛡️ Cyber Security Enthusiast | HTB Machine Slayer | CTF Player
+### Hi, I'm Rohit
 
-I'm a passionate Security Researcher focused on solving complex challenges on Hack The Box and participating in global CTFs. I believe in learning by breaking and securing systems.
+Founder, systems builder, and offensive security researcher. Before building real-time AI telephony infrastructure, I cut my teeth on vulnerability research, exploit development, and reverse engineering — now applying that low-level systems mindset to **[GLCalls](https://www.glcalls.com)**.
 
----
+#### Currently Building
+- **[GLCalls](https://www.glcalls.com)** — Real-time, bidirectional cross-language voice translation directly over standard PSTN phone networks with no app required on the receiver's phone. Built with a custom 8kHz G.711 μ-law telephony DSP pipeline, zero-allocation echo shielding, directional barge-in, and streaming ASR → LLM → TTS orchestration tuned for Indic languages (Punjabi, Hindi, English).
 
-### 🚩 Hack The Box Stats
-[![Rohitberiwala's HTB Stats](https://www.hackthebox.eu/badge/image/2079760)](https://app.hackthebox.com/users/2079760)
+#### Offensive Security & Vulnerability Research
+- **Hack The Box:** Seasonal Global Top 1,000 Rank (#928) — active penetration testing & exploitation background.
+- **Public CVE Research & Reverse Engineering:** Practical PoCs and technical analyses across Linux, WebKit, Python, and Node.js ecosystems (, , , , ).
 
----
-
-### 🚀 Featured Security Research
-* [Motioneye RCE (CVE-2025-60787)](https://github.com/Rohitberiwala/Motioneye-RCE-CVE-2025-60787): Exploit for OS Command Injection vulnerability.
-* [Telnetd PrivEsc (CVE-2026-28372)](https://github.com/Rohitberiwala/CVE-2026-28372): Local Privilege Escalation via environment injection.
-
----
-
-### 🛠️ My Lab Environment
-Kali Linux BurpSuite Metasploit Nmap Wireshark
-
----
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohitberiwala&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohitberiwala&layout=compact&theme=tokyonight)
-
-### 🐍 My Contribution Snake
-![Snake Animation](https://raw.githubusercontent.com/Rohitberiwala/Rohitberiwala/output/github-contribution-grid-snake.svg)
+#### Links
+- Live Demo: [glcalls.com](https://www.glcalls.com)
