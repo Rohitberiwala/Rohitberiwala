@@ -7,7 +7,7 @@ Founder, systems builder, and offensive security researcher. Before building rea
 
 #### Offensive Security & Vulnerability Research
 - **Hack The Box:** Seasonal Global Top 1,000 Rank (#928) — active penetration testing & exploitation background.
-- **Public CVE Research & Reverse Engineering:** Practical PoCs and technical analyses across Linux, WebKit, Python, and Node.js ecosystems (, , , , ).
+- **Public CVE Research & Reverse Engineering:** Practical PoCs and technical analyses across Linux, WebKit, Python, and Node.js ecosystems (`CVE-2025-60787`, `CVE-2026-28372`, `CVE-2024-23222`, `CVE-2025-4517`, `CVE-2026-29786`).
 
 #### Links
 - Live Demo: [glcalls.com](https://www.glcalls.com)
